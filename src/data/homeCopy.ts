@@ -139,12 +139,12 @@ const homeCopy: Record<Locale, HomeCopy> = {
       {
         title: "Atoms.dev 竞品分析",
         desc: "针对 Atoms.dev 的产品与市场竞争格局拆解。",
-        href: "https://pcn90ikbvz2j.feishu.cn/wiki/RdqqwtrYZilRhNkx8Gkcaaymn0b",
+        href: "https://my.feishu.cn/wiki/KiENwHM39iorSKk2da9coCj0nRb?from=from_copylink",
       },
       {
         title: "Atoms.dev SEO 现状分析&执行方案",
         desc: "Atoms.dev 的 SEO 现状诊断与可落地的执行方案。",
-        href: "https://pcn90ikbvz2j.feishu.cn/wiki/JMWQw8sHFigl6VkUGzocQvKVnJc",
+        href: "https://my.feishu.cn/wiki/GVSSw9XFIiFyvuk95APc2AdxnKe?from=from_copylink",
       },
       {
         title: "MFW 入境游项目 SEO 增长策划书",
@@ -313,12 +313,12 @@ const homeCopy: Record<Locale, HomeCopy> = {
       {
         title: "Atoms.dev Competitive Analysis",
         desc: "A competitive teardown of Atoms.dev and its market landscape.",
-        href: "https://pcn90ikbvz2j.feishu.cn/wiki/RdqqwtrYZilRhNkx8Gkcaaymn0b",
+        href: "https://my.feishu.cn/wiki/KiENwHM39iorSKk2da9coCj0nRb?from=from_copylink",
       },
       {
         title: "Atoms.dev SEO Audit & Execution Plan",
         desc: "An SEO audit of Atoms.dev with an actionable execution plan.",
-        href: "https://pcn90ikbvz2j.feishu.cn/wiki/JMWQw8sHFigl6VkUGzocQvKVnJc",
+        href: "https://my.feishu.cn/wiki/GVSSw9XFIiFyvuk95APc2AdxnKe?from=from_copylink",
       },
       {
         title: "MFW Inbound Tourism SEO Growth Plan",
