@@ -81,23 +81,23 @@ const pages = {
 };
 
 const queries = [
-  { name: "外傭黑名單", clicks: "451", position: "3.7", page: pages.blacklist },
+  { name: "外傭黑名單", clicks: "447", position: "3.7", page: pages.blacklist },
   { name: "工人姐姐返大陸簽證收費", clicks: "268", position: "4.8", page: pages.visa },
   { name: "工人姐姐黑名單", clicks: "275", position: "3.6", page: pages.blacklist },
-  { name: "工人黑名單", clicks: "251", position: "4.2", page: pages.blacklist },
-  { name: "工人姐姐工作清單", clicks: "153", position: "4.4", page: pages.schedule },
+  { name: "工人黑名單", clicks: "249", position: "4.2", page: pages.blacklist },
+  { name: "工人姐姐工作清單", clicks: "151", position: "4.4", page: pages.schedule },
   { name: "工人姐姐工作時間表", clicks: "160", position: "3.3", page: pages.schedule },
-  { name: "工人姐姐時間表", clicks: "126", position: "3.2", page: pages.schedule },
+  { name: "工人姐姐時間表", clicks: "124", position: "3.2", page: pages.schedule },
   { name: "工人工作時間表", clicks: "121", position: "3.7", page: pages.schedule },
   { name: "入境處blacklist工人", clicks: "120", position: "1.6", page: pages.blacklist },
-  { name: "印傭每日工作表", clicks: "97", position: "4.2", page: pages.schedule },
-  { name: "印傭工作時間表excel", clicks: "104", position: "3.7", page: pages.download },
-  { name: "菲傭工作時間表excel", clicks: "91", position: "3.4", page: pages.download },
+  { name: "印傭每日工作表", clicks: "97", position: "4.3", page: pages.schedule },
+  { name: "印傭工作時間表excel", clicks: "103", position: "3.7", page: pages.download },
+  { name: "菲傭工作時間表excel", clicks: "90", position: "3.4", page: pages.download },
   { name: "工人姐姐返大陸簽證多次", clicks: "84", position: "3.9", page: pages.visa },
-  { name: "菲傭面試問題英文", clicks: "72", position: "9.7", page: pages.interview },
-  { name: "工人姐姐返大陸簽證代辦", clicks: "69", position: "7.0", page: pages.visa },
+  { name: "菲傭面試問題英文", clicks: "72", position: "9.8", page: pages.interview },
+  { name: "工人姐姐返大陸簽證代辦", clicks: "69", position: "6.9", page: pages.visa },
   { name: "工人時間表excel", clicks: "56", position: "2.9", page: pages.download },
-  { name: "工人房法例", clicks: "59", position: "3.7", page: pages.accommodation },
+  { name: "工人房法例", clicks: "59", position: "3.8", page: pages.accommodation },
   { name: "外傭工作時間表excel", clicks: "57", position: "3.4", page: pages.download },
   { name: "工人姐姐時間表excel", clicks: "62", position: "2.3", page: pages.download },
   { name: "菲傭黑名單", clicks: "50", position: "3.2", page: pages.blacklist },
@@ -110,23 +110,23 @@ const queries = [
   { name: "工人姐姐返大陸簽證申請表", clicks: "40", position: "7.1", page: pages.visa },
   { name: "外傭工作表", clicks: "39", position: "7.2", page: pages.schedule },
   { name: "工人姐姐返大陸簽證", clicks: "31", position: "6.3", page: pages.visa },
-  { name: "工人房", clicks: "38", position: "6.6", page: pages.accommodation },
+  { name: "工人房", clicks: "38", position: "6.7", page: pages.accommodation },
   { name: "外傭中國旅遊簽證", clicks: "32", position: "6.6", page: pages.visa },
   { name: "印傭人工", clicks: "28", position: "5.7", page: pages.salary },
   { name: "工人姐姐人工2026", clicks: "27", position: "6.7", page: pages.minimumWage },
   { name: "陽光女傭好唔好", clicks: "32", position: "7.1", page: pages.sunshine },
-  { name: "外傭提早解約原因", clicks: "29", position: "6.3", page: pages.breakContract },
+  { name: "外傭提早解約原因", clicks: "28", position: "6.3", page: pages.breakContract },
   { name: "印尼姐姐返大陸", clicks: "29", position: "6.5", page: pages.visa },
   { name: "請工人心得", clicks: "27", position: "6.8", page: pages.experience },
   { name: "工人姐姐返大陸", clicks: "27", position: "6.7", page: pages.visa },
   { name: "工人中國簽證", clicks: "26", position: "6.5", page: pages.visa },
-  { name: "工人姐姐返大陸簽證預約", clicks: "25", position: "6.2", page: pages.visa },
+  { name: "工人姐姐返大陸簽證預約", clicks: "25", position: "6.1", page: pages.visa },
   { name: "工人膳食津貼", clicks: "24", position: "5.0", page: pages.food },
   { name: "中旅社外傭簽證收費", clicks: "23", position: "5.7", page: pages.visa },
-  { name: "菲傭申請中國簽證", clicks: "25", position: "6.1", page: pages.visa },
+  { name: "菲傭申請中國簽證", clicks: "25", position: "6.0", page: pages.visa },
   { name: "工人姐姐返大陸簽證網上申請", clicks: "33", position: "6.3", page: pages.visa },
   { name: "請本地完約工人手續", clicks: "25", position: "6.5", page: pages.timeline },
-  { name: "菲律賓入境中國簽證費用", clicks: "25", position: "7.5", page: pages.visa },
+  { name: "菲律賓入境中國簽證費用", clicks: "25", position: "7.6", page: pages.visa },
   { name: "工人姐姐 工作時間表", clicks: "27", position: "6.7", page: pages.schedule },
   { name: "工人姐姐中國簽證", clicks: "21", position: "6.5", page: pages.visa },
   { name: "外傭申請中國簽證", clicks: "22", position: "6.7", page: pages.visa },
@@ -159,7 +159,7 @@ export default function QuerySea() {
         <p className={styles.querySeaNote}>
           词海保留 20 个核心词，并补充 30 个 Google 第 6–10 位的高点击词，共 50 个；
           <br />
-          补充词按 2025.11.24–2026.12.16 累计点击排序，页面归属按主题匹配。
+          补充词按 2025.11.24–2026.12.14 累计点击排序，页面归属按主题匹配。
           <br />
           注：数据源为 Google Search Console API 全量查询词，点击与排名为该期间的累计值。
         </p>
