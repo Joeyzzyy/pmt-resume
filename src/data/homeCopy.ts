@@ -205,8 +205,10 @@ const homeCopy: Record<Locale, HomeCopy> = {
       {
         number: "02",
         title: "AI 内容生产",
-        description: "选型逻辑：一个人做内容站，产能是瓶颈。用 Gemini 做思维发散，Perplexity 做事实核查，YouMind 做视觉资产——三者互补，人工把控终稿质量。",
+        description: "选型逻辑：一个人做内容站，产能是瓶颈。我现在的写作链路是 MiniMax Agent 串流程、Qwen3.8-Flash 出长文，Gemini 做思维发散、Perplexity 做事实核查、YouMind 做视觉资产——各管一环，人工把控终稿质量。",
         items: [
+          { name: "MiniMax Agent", description: "我日常主力使用的 AI Agent：拆解选题、检索资料、搭大纲、推进长文写作与改稿，一个 Agent 串起内容生产全流程" },
+          { name: "Qwen3.8-Flash", description: "与 Agent 搭配的写作模型：负责长文成稿与中文文风把控，速度快、指令遵循好，适合按搜索意图批量产出正文" },
           { name: "Gemini", description: "主题集群规划、文章大纲发散、搜索意图分析，大幅提升内容生产效率和覆盖广度" },
           { name: "Perplexity", description: "溯源权威数据和行业报告，为文章提供可信引用，增强内容的 EEAT 权威性" },
           { name: "YouMind", description: "为每篇文章创建原创配图和信息图，提升视觉吸引力和页面停留时间" },
@@ -225,7 +227,7 @@ const homeCopy: Record<Locale, HomeCopy> = {
       {
         number: "04",
         title: "工程与开发",
-        description: "选型逻辑：非工程背景，但技术 SEO 离不开代码，AI 时代更需要「会用工具的人」。我在学 SEO 的同时自学了 Claude Code，从零搭建了你正在浏览的这个网站。",
+        description: "选型逻辑：非工程背景，但技术 SEO 离不开代码，AI 时代更需要「会用工具的人」。我在学 SEO 的同时自学了 Claude Code，如今日常工程协作主要用 MiniMax Agent，从零搭建了你正在浏览的这个网站。",
         items: [
           { name: "Claude Code", description: "AI 编程搭档。用它搭建本站（Next.js + Tailwind）、调试技术 SEO 问题。从 0 到 1 体现的是快速学习和跨领域整合能力" },
           { name: "Kimi", description: "与 Claude Code 类似的 AI 编程助手，用于代码生成、调试优化和网站功能迭代，提升开发效率" },
@@ -379,8 +381,10 @@ const homeCopy: Record<Locale, HomeCopy> = {
       {
         number: "02",
         title: "AI Content Production",
-        description: "Selection rationale: production capacity is the bottleneck for a one-person content site. Gemini expands ideas, Perplexity verifies facts, and YouMind creates visual assets—three complementary tools with human oversight of final quality.",
+        description: "Selection rationale: production capacity is the bottleneck for a one-person content site. My writing loop now runs on MiniMax Agent for orchestration and Qwen3.8-Flash for long-form drafts, with Gemini expanding ideas, Perplexity verifying facts, and YouMind creating visual assets—each covering one stage, with human oversight of final quality.",
         items: [
+          { name: "MiniMax Agent", description: "The AI agent I run on daily: breaks down topics, gathers sources, builds outlines, and drives long-form drafting and revision in a single loop" },
+          { name: "Qwen3.8-Flash", description: "The writing model I pair it with for long-form drafts and Chinese prose—fast, instruction-following, and cheap enough to run at scale against search intent" },
           { name: "Gemini", description: "Plan topic clusters, expand article outlines, and analyze search intent to improve content production efficiency and coverage" },
           { name: "Perplexity", description: "Trace authoritative data and industry reports to provide credible citations and strengthen E-E-A-T signals" },
           { name: "YouMind", description: "Create original images and infographics for articles to improve visual appeal and engagement" },
@@ -399,7 +403,7 @@ const homeCopy: Record<Locale, HomeCopy> = {
       {
         number: "04",
         title: "Engineering & Development",
-        description: "Selection rationale: I do not come from an engineering background, but technical SEO requires code, and the AI era rewards people who know how to use tools. While learning SEO, I taught myself Claude Code and built this website from scratch.",
+        description: "Selection rationale: I do not come from an engineering background, but technical SEO requires code, and the AI era rewards people who know how to use tools. While learning SEO, I taught myself Claude Code, and I now run most day-to-day engineering work in MiniMax Agent—building this website from scratch.",
         items: [
           { name: "Claude Code", description: "My AI programming partner for building this site with Next.js and Tailwind and debugging technical SEO issues—proof of my ability to learn quickly and integrate skills across disciplines" },
           { name: "Kimi", description: "An AI coding assistant similar to Claude Code, used for code generation, debugging, and website feature iteration to improve development efficiency" },
