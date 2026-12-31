@@ -92,7 +92,7 @@ const homeCopy: Record<Locale, HomeCopy> = {
         { text: "在 " },
         { text: "maidinhk.com", href: "https://maidinhk.com" },
         { text: " 项目中，我从 0 搭建内容策略，在没有外链资源和付费推广的情况下，" },
-        { text: "3 个月让核心关键词进入 Google 首页，如今 1,849 个页面持续获得曝光、84.2% 进入第一页。", emphasis: true },
+        { text: "3 个月让核心关键词进入 Google 首页，近 28 天 1,730 个页面持续获得曝光、84.2% 进入 Google 第一页。", emphasis: true },
         { text: "我希望继续用内容、数据和执行力，为业务带来可验证的增长。" },
       ],
     ],
@@ -166,7 +166,7 @@ const homeCopy: Record<Locale, HomeCopy> = {
     products: [
       {
         name: "maidinhk 信息站",
-        desc: "香港外佣垂直信息站。零外链、零付费推广，累计 54,725 点击、1,763,757 曝光，6,768 个关键词进入 Google 首页。",
+        desc: "香港外佣垂直信息站。零外链、零付费推广，累计 51,577 点击、1,611,158 曝光，7,360 个关键词进入 Google 首页。",
         url: "https://maidinhk.com/blog",
         domain: "maidinhk.com/blog",
         image: "/images/products/maidinhk-blog.png",
@@ -266,7 +266,7 @@ const homeCopy: Record<Locale, HomeCopy> = {
         { text: "For " },
         { text: "maidinhk.com", href: "https://maidinhk.com" },
         { text: ", I built the content strategy from scratch. With no backlink resources or paid promotion, " },
-        { text: "core keywords reached Google's first page within three months; today 1,849 pages keep earning impressions, 84.2% of them ranking on page one.", emphasis: true },
+        { text: "core keywords reached Google's first page within three months; in the latest 28-day window, 1,730 pages kept earning impressions and 84.2% of them ranked on Google's first page.", emphasis: true },
         { text: " I want to keep using content, data, and execution to deliver measurable business growth." },
       ],
     ],
@@ -340,7 +340,7 @@ const homeCopy: Record<Locale, HomeCopy> = {
     products: [
       {
         name: "maidinhk Info Hub",
-        desc: "A vertical info site for Hong Kong domestic helpers. No backlinks or paid ads—54,725 clicks and 1,763,757 impressions, with 6,768 keywords on Google's first page.",
+        desc: "A vertical info site for Hong Kong domestic helpers. No backlinks or paid ads—51,577 clicks and 1,611,158 impressions, with 7,360 keywords on Google's first page.",
         url: "https://maidinhk.com/blog",
         domain: "maidinhk.com/blog",
         image: "/images/products/maidinhk-blog.png",

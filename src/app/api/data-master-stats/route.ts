@@ -2,11 +2,11 @@ import { NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 
 // 模拟数据（当环境变量未配置时使用）
-// 兜底数据：与 Google Search Console 实测一致（最近 28 天 2026.12.02–12.29）
+// 兜底数据：与 Google Search Console 实测一致（最近 28 天 2026.11.19–12.16）
 const mockData = {
-  queryCount: 13043,
-  pageCount: 1849,
-  totalCount: 14892,
+  queryCount: 13245,
+  pageCount: 1730,
+  totalCount: 14975,
   topQueries: [
     { query: "迪士尼長者門票", impressions: 894, clicks: 13, ctr: 0.014541, position: 7.8 },
     { query: "化痰止咳湯", impressions: 805, clicks: 4, ctr: 0.004969, position: 5.9 },
@@ -44,10 +44,10 @@ const mockData = {
     { page: "https://maidinhk.com/blog/old-age-allowance", impressions: 6626, clicks: 57, ctr: 0.008602, position: 9.2 },
   ],
   rankingDistribution: [
-    { range: "top1-5", label: "Top 1-5", count: 258, percentage: 14.0, color: "#27c3da", description: "首页顶部，冲刺 Top 3" },
-    { range: "top6-10", label: "Top 6-10", count: 1298, percentage: 70.2, color: "#5fd4e6", description: "首页中部，稳定流量" },
-    { range: "top11-30", label: "Top 11-30", count: 263, percentage: 14.2, color: "#8e24aa", description: "第2-3页，潜力待挖" },
-    { range: "beyond30", label: "31+", count: 30, percentage: 1.6, color: "#e0e0e0", description: "第4页后，需重点优化" },
+    { range: "top1-5", label: "Top 1-5", count: 274, percentage: 15.8, color: "#27c3da", description: "首页顶部，冲刺 Top 3" },
+    { range: "top6-10", label: "Top 6-10", count: 1183, percentage: 68.4, color: "#5fd4e6", description: "首页中部，稳定流量" },
+    { range: "top11-30", label: "Top 11-30", count: 255, percentage: 14.7, color: "#8e24aa", description: "第2-3页，潜力待挖" },
+    { range: "beyond30", label: "31+", count: 18, percentage: 1.0, color: "#e0e0e0", description: "第4页后，需重点优化" },
   ],
   searchIntent: [
     { dimension: "信息价值", siteAverage: 72, highClickPages: 85, topKeywords: ["外傭黑名單", "工人姐姐工作清單", "外傭每日工作程序表"], description: "用户主动搜索外佣相关政策、流程类信息 (占比 93%)", weight: 0.9 },

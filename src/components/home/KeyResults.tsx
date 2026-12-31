@@ -36,26 +36,26 @@ export default function KeyResults() {
       <dl className={styles.trafficStats} aria-label="全站累计成果">
         <div>
           <dt>累计点击</dt>
-          <dd>54,725</dd>
+          <dd>51,577</dd>
         </div>
         <div>
           <dt>累计曝光</dt>
-          <dd>1,763,757</dd>
+          <dd>1,611,158</dd>
         </div>
         <div>
           <dt>出词规模</dt>
-          <dd>19,602</dd>
+          <dd>17,896</dd>
         </div>
         <div>
           <dt>关键词 Top 10</dt>
-          <dd>6,768</dd>
+          <dd>7,360</dd>
         </div>
       </dl>
       <p className={styles.trafficProofNote}>
-        1,849 个页面在最近 28 天持续获得曝光，其中 1,556 个（84.2%）平均排名进入 Google 第一页；全站累计点击中，Top 10 关键词贡献 19.9%。
+        1,730 个页面在最近 28 天持续获得曝光，其中 1,457 个（84.2%）平均排名进入 Google 第一页；全站累计点击中，Top 10 关键词贡献 19.4%。
       </p>
       <p className={styles.trafficDataNote}>
-        数据范围：2025.11.24–2026.12.29 · Web 搜索 · 数据源：Google Search Console API（全量，非网页导出）。注：出词规模与累计指标为下限；排名类指标口径为最近 28 天（2026.12.02–12.29）的平均排名。
+        数据范围：2025.11.24–2026.12.16 · Web 搜索 · 数据源：Google Search Console API（全量，非网页导出）。注：出词规模与累计指标为下限；排名类指标口径为最近 28 天（2026.11.19–12.16）的平均排名。
       </p>
     </header>
 
@@ -63,7 +63,7 @@ export default function KeyResults() {
       <div className={styles.trafficImageWrap}>
         <LightboxImage
           src="/images/seo-data/maidinhk-gsc.png"
-          alt="maidinhk.com 自建站以来（2025.11–2026.12）Google Search Console 每日点击与曝光趋势图"
+          alt="maidinhk.com 自建站以来（2025.11.24–2026.12.16）Google Search Console 每日点击与曝光趋势图"
           width={2084}
           height={844}
           className={styles.trafficImg}
@@ -71,7 +71,7 @@ export default function KeyResults() {
         />
       </div>
       <figcaption className={styles.trafficCaption}>
-        maidinhk.com 自建站以来点击与曝光趋势（2025.11–2026.12）· 数据来源：Google Search Console API · 点击图片可放大
+        maidinhk.com 自建站以来点击与曝光趋势（2025.11.24–2026.12.16）· 数据来源：Google Search Console API · 点击图片可放大
       </figcaption>
     </figure>
 
@@ -98,12 +98,12 @@ export default function KeyResults() {
       </li>
       <li className={styles.trafficPhase}>
         <div className={styles.trafficPhaseMeta}>
-          <span className={styles.trafficPhasePeriod}>9 月至今</span>
+          <span className={styles.trafficPhasePeriod}>9–12 月</span>
         </div>
         <h2 className={styles.trafficPhaseTitle}>重启复苏</h2>
         <p className={styles.trafficPhaseMetric}>9 月止跌 +54%，10–12 月连续刷新纪录</p>
         <p className={styles.trafficPhaseDesc}>
-          10 月点击 6,064、曝光 19.5 万；11 月 9,602 点击、37.6 万曝光；12 月（29 天）10,038 点击、45.2 万曝光，月点击首次破万。
+          10 月点击 6,064、曝光 19.5 万；11 月 9,602 点击、37.6 万曝光；12 月上半月 6,890 点击、29.9 万曝光；近 28 天累计 11,211 点击、47.6 万曝光，为建站以来 28 天窗口最高水平。
         </p>
       </li>
     </ol>
@@ -336,9 +336,9 @@ export default function KeyResults() {
                 </div>
 
                 <div className={styles.rescueRunRate}>
-                  <span className={styles.rescueRunRateLabel}>12 月实际（29 天）</span>
-                  <strong>10,038 点击 / 45.2 万曝光</strong>
-                  <small>来自 Google Search Console 的实际月度数据，非趋势预估。</small>
+                  <span className={styles.rescueRunRateLabel}>近 28 天实际（2026.11.19–12.16）</span>
+                  <strong>11,211 点击 / 47.6 万曝光</strong>
+                  <small>来自 Google Search Console 的实际数据，非趋势预估；为建站以来 28 天窗口最高水平。</small>
                 </div>
               </div>
             </section>
