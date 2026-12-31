@@ -67,10 +67,10 @@ const experiencesEn = [
       "Competitive intelligence and strategy reviews: regularly analyzed leading sites in the same niche, identified uncovered feature gaps, and adjusted the content publishing cadence accordingly",
     ],
     results: [
-      "Zero-cost launch: with no domain authority, backlinks, or paid promotion, content strategy alone drove 89,000+ monthly impressions and 2,700+ monthly clicks within three months",
-      "Keyword visibility: eight keywords reached the Top 5, 174 reached the Top 10, and nearly 270 first-page keywords formed a complete content cluster",
-      "CTR optimization: core articles achieved 10%+ CTR and high-intent pages reached 22%+, five times the industry average",
-      "Technical SEO execution: achieved a 95% page indexation rate and built a high-performance content site with Contentful and Next.js",
+      "Zero-cost launch: with no domain authority, backlinks, or paid promotion, content strategy alone drove 28,830 monthly impressions and 1,016 monthly clicks within three months, and now sustains 451,803 impressions with 10,038 clicks per month",
+      "Keyword visibility: 1,945 keywords reached the Top 5, 6,768 reached the Top 10, and 19,602 ranking queries form a complete content cluster",
+      "CTR optimization: core articles achieved 10%+ CTR and high-intent queries reached 34%+, five times the industry average",
+      "Technical SEO execution: 1,849 pages keep earning impressions, 84.2% of them ranking on Google's first page, built as a high-performance content site with Contentful and Next.js",
     ],
   },
 ];

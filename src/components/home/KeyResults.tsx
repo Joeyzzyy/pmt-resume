@@ -36,26 +36,26 @@ export default function KeyResults() {
       <dl className={styles.trafficStats} aria-label="全站累计成果">
         <div>
           <dt>累计点击</dt>
-          <dd>37,557</dd>
+          <dd>54,725</dd>
         </div>
         <div>
           <dt>累计曝光</dt>
-          <dd>1,020,397</dd>
+          <dd>1,763,757</dd>
         </div>
         <div>
           <dt>出词规模</dt>
-          <dd>1,000+</dd>
+          <dd>19,602</dd>
         </div>
         <div>
           <dt>关键词 Top 10</dt>
-          <dd>773</dd>
+          <dd>6,768</dd>
         </div>
       </dl>
       <p className={styles.trafficProofNote}>
-        588 个独立页面中，391 个平均排名进入 Google 第一页；Top 10 文章贡献全站 44.6% 点击。
+        1,849 个页面在最近 28 天持续获得曝光，其中 1,556 个（84.2%）平均排名进入 Google 第一页；全站累计点击中，Top 10 关键词贡献 19.9%。
       </p>
       <p className={styles.trafficDataNote}>
-        数据范围：2026.01.09–11.08 · Web 搜索。注：本报表受 GSC 网页版导出限制，仅含前 1,000 条 Query，未包含全部关键词；出词规模为下限，Top 排名数量仅为该导出样本统计，非全站精确总量。
+        数据范围：2025.11.24–2026.12.29 · Web 搜索 · 数据源：Google Search Console API（全量，非网页导出）。注：出词规模与累计指标为下限；排名类指标口径为最近 28 天（2026.12.02–12.29）的平均排名。
       </p>
     </header>
 
@@ -63,7 +63,7 @@ export default function KeyResults() {
       <div className={styles.trafficImageWrap}>
         <LightboxImage
           src="/images/seo-data/maidinhk-gsc.png"
-          alt="maidinhk.com 自建站以来 Google Search Console 每日点击与曝光趋势图"
+          alt="maidinhk.com 自建站以来（2025.11–2026.12）Google Search Console 每日点击与曝光趋势图"
           width={2084}
           height={844}
           className={styles.trafficImg}
@@ -71,7 +71,7 @@ export default function KeyResults() {
         />
       </div>
       <figcaption className={styles.trafficCaption}>
-        maidinhk.com 自建站以来点击与曝光趋势 · 数据来源：Google Search Console · 点击图片可放大
+        maidinhk.com 自建站以来点击与曝光趋势（2025.11–2026.12）· 数据来源：Google Search Console API · 点击图片可放大
       </figcaption>
     </figure>
 
@@ -83,7 +83,7 @@ export default function KeyResults() {
         <h2 className={styles.trafficPhaseTitle}>快速起量</h2>
         <p className={styles.trafficPhaseMetric}>0 → 月点击 5,137 / 曝光 11.9 万</p>
         <p className={styles.trafficPhaseDesc}>
-          平均排名从 11.6 提升至 6.3，新站 2–3 个月即进入 Google 第一页。
+          平均排名从 11.9 提升至 6.3，新站 2–3 个月即进入 Google 第一页。
         </p>
       </li>
       <li className={styles.trafficPhase}>
@@ -91,9 +91,9 @@ export default function KeyResults() {
           <span className={styles.trafficPhasePeriod}>6–8 月</span>
         </div>
         <h2 className={styles.trafficPhaseTitle}>维护衰退</h2>
-        <p className={styles.trafficPhaseMetric}>点击 -43% 至 2,950</p>
+        <p className={styles.trafficPhaseMetric}>点击 -42.6% 至 2,950</p>
         <p className={styles.trafficPhaseDesc}>
-          合作方业务调整、内容停更，排名均值跌至 11.8，跌出第一页。
+          合作方业务调整、内容停更，排名均值跌至 11.2，跌出第一页。
         </p>
       </li>
       <li className={styles.trafficPhase}>
@@ -101,9 +101,9 @@ export default function KeyResults() {
           <span className={styles.trafficPhasePeriod}>9 月至今</span>
         </div>
         <h2 className={styles.trafficPhaseTitle}>重启复苏</h2>
-        <p className={styles.trafficPhaseMetric}>9 月止跌 +54%，10 月双创历史新高</p>
+        <p className={styles.trafficPhaseMetric}>9 月止跌 +54%，10–12 月连续刷新纪录</p>
         <p className={styles.trafficPhaseDesc}>
-          10 月点击 6,064、曝光 19.5 万；11 月前 8 天日均点击 317，是 8 月低谷的 3.3 倍，全月 run-rate 约 9,500 点击 / 33 万曝光。
+          10 月点击 6,064、曝光 19.5 万；11 月 9,602 点击、37.6 万曝光；12 月（29 天）10,038 点击、45.2 万曝光，月点击首次破万。
         </p>
       </li>
     </ol>
@@ -122,7 +122,7 @@ export default function KeyResults() {
       early={
         <div className={styles.phaseContent}>
           <p className={styles.phaseIntro}>
-            以下 5 个维度，是我从零运营 maidinhk.com 前 3 个月的真实成果。所有数据均来自 Google Search Console 导出，可随时验证。
+            以下 5 个维度，是我从零运营 maidinhk.com 前 3 个月（2025.11.24–2026.02.23）的真实成果。所有数据均来自 Google Search Console 导出，可随时验证。
           </p>
           <div className={styles.dataShowcase}>
       {/* 01 流量增长爆发力 */}
@@ -189,11 +189,11 @@ export default function KeyResults() {
         <span className={styles.dataNum}>03</span>
         <h3 className={styles.dataTitle}>高质量内容点击率（CTR）</h3>
         <p className={styles.dataHighlight}>
-          核心文章 CTR 10.02% &middot; 高意向词 CTR 31.8%
+          核心文章 CTR 12.02% &middot; 高意向词 CTR 31.8%
         </p>
         <p className={styles.dataDesc}>
           行业平均搜索点击率 3%-5%，我的核心页面达到
-          10%-30%，是 TDK
+          12%-31.8%，是 TDK
           优化极致的体现——不仅懂流量，还懂用户心理学。
         </p>
         <div className={styles.dataImages}>
@@ -234,7 +234,7 @@ export default function KeyResults() {
         <span className={styles.dataNum}>05</span>
         <h3 className={styles.dataTitle}>跨区域市场渗透</h3>
         <p className={styles.dataHighlight}>
-          香港主市场 90%+ &middot; 辐射台湾、澳门及海外华人
+          香港主市场 86.8% 点击 &middot; 辐射台湾、澳门及海外华人
         </p>
         <p className={styles.dataDesc}>
           主攻香港的同时，具备多语言/多地区 SEO
@@ -276,7 +276,7 @@ export default function KeyResults() {
                     <span>竞对跟进</span>
                   </div>
                   <p>
-                    5 月 → 8 月：点击 5,137 → 2,950（<strong>-42.6%</strong>）；曝光 -45.5%；平均排名 7.2 → 11.8。
+                    5 月 → 8 月：点击 5,137 → 2,950（<strong>-42.6%</strong>）；曝光 -45.5%；平均排名 7.2 → 11.2。
                   </p>
                 </div>
               </div>
@@ -326,19 +326,19 @@ export default function KeyResults() {
                   <div className={styles.rescueCard}>
                     <span className={styles.rescuePeriod}>10 月 · 新高</span>
                     <strong className={styles.rescueValue}>6,064</strong>
-                    <p>月点击；曝光 19.5 万，双创历史新高，点击较 5 月峰值高 18%。</p>
+                    <p>月点击；曝光 19.5 万，点击较 5 月峰值高 18%。</p>
                   </div>
                   <div className={styles.rescueCard}>
                     <span className={styles.rescuePeriod}>11 月 · 延续</span>
-                    <strong className={styles.rescueValue}>317</strong>
-                    <p>前 8 天日均点击，是 8 月低谷的 3.3 倍。</p>
+                    <strong className={styles.rescueValue}>9,602</strong>
+                    <p>11 月整月点击、曝光 37.6 万，是 8 月低谷的 3.3 倍。</p>
                   </div>
                 </div>
 
                 <div className={styles.rescueRunRate}>
-                  <span className={styles.rescueRunRateLabel}>11 月全月 run-rate（预估）</span>
-                  <strong>约 9,500 点击 / 33 万曝光</strong>
-                  <small>按 11 月前 8 天日均表现推算，属于趋势预估，非最终月度数据。</small>
+                  <span className={styles.rescueRunRateLabel}>12 月实际（29 天）</span>
+                  <strong>10,038 点击 / 45.2 万曝光</strong>
+                  <small>来自 Google Search Console 的实际月度数据，非趋势预估。</small>
                 </div>
               </div>
             </section>

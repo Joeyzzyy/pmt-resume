@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     absolute: "庞梦桐 — 内容运营 · SEO 增长 | 从特斯拉到独立站 SEO 实战",
   },
   description:
-    "庞梦桐，前特斯拉新媒体运营，现专注独立站 SEO 增长。3 个月将 maidinhk.com 核心关键词推上 Google 首页，191 个关键词进入 Top 10。关键词调研、内容策略、技术 SEO、数据分析——完整的 SEO 能力闭环。",
+    "庞梦桐，前特斯拉新媒体运营，现专注独立站 SEO 增长。3 个月将 maidinhk.com 核心关键词推上 Google 首页，如今 6,768 个关键词稳居 Top 10。关键词调研、内容策略、技术 SEO、数据分析——完整的 SEO 能力闭环。",
   keywords: [
     "庞梦桐",
     "SEO",
